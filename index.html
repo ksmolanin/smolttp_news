@@ -1,0 +1,22 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ site.title }}</title>
+  <link rel="alternate" type="application/rss+xml" href="{{ '/feed.xml' | relative_url }}">
+</head>
+<body>
+  <div id="posts-list">
+    {% for post in site.posts %}
+      <article class="post-item">
+        <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+        <time>{{ post.date | date: "%Y-%m-%d" }}</time>
+        <div class="post-content">{{ post.content }}</div>
+      </article>
+    {% endfor %}
+  </div>
+</body>
+</html>
