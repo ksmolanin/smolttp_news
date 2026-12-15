@@ -1,0 +1,4 @@
+title: Мой блог
+description: Сайт для парсинга и заметок
+plugins:
+  - jekyll-feed
